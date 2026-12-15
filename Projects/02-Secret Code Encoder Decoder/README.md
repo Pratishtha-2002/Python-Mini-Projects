@@ -11,19 +11,18 @@ Combines encoding and decoding in a single program to turn plain text into a sec
 • Decode: Reverses the code back with [::-1], then restores @ -> a, 3 -> e, and 1 -> i.
 
 ## How to Run
-
-## bash
+```
 python encode decode condition.py
+```
 
-## Sample Input / Output
-## Encode 
+## Output
+Encode 
 ```
 Enter your choice (encode/decode): encode
 Enter your secret message: meet me at five
 Secret code: 3v1f t@ 3m t33m
 ```
-
-## Decode
+Decode
 ```
 Enter your choice (encode/decode): decode
 Enter the secret code: 3v1f t@ 3m t33m

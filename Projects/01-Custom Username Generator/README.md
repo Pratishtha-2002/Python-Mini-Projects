@@ -13,16 +13,14 @@ Builds a clean lowercase username with an underscore (_) separator from the user
 
 ## How to Run
 ```
-Bash
 python username.py
 ```
 
 
-## Sample Input / Output
+## Output
 ```
 Enter your first name: Rohit
 Enter your last name: Sharma
 Enter your birth year: 2004
 Your generated username is: roh_rma04
-
 ```

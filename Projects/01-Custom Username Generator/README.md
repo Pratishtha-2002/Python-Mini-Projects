@@ -11,13 +11,14 @@ Builds a clean lowercase username with an underscore (_) separator from the user
 
 • Joins the parts with + and converts the result to lowercase using .lower().
 
-How to Run
-
-## Bash
+## How to Run
+```
+Bash
 python username.py
+```
 
 
-Sample Input / Output
+## Sample Input / Output
 ```
 Enter your first name: Rohit
 Enter your last name: Sharma
